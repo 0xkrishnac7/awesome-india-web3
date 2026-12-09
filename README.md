@@ -9,6 +9,7 @@ a curated list of communities, events, hackathon platforms and reads for anyone 
 - [ecosystem outposts](#ecosystem-outposts)
 - [events & conferences](#events--conferences)
 - [hackathon platforms & calendars](#hackathon-platforms--calendars)
+- [toolkits & templates](#toolkits--templates)
 - [policy & advocacy](#policy--advocacy)
 - [reads & reports](#reads--reports)
 - [contribute](#contribute)
@@ -38,6 +39,12 @@ a curated list of communities, events, hackathon platforms and reads for anyone 
 - [Devfolio](https://devfolio.co/hackathons) - where most indian web3 hackathons live
 - [dev.events: web3 in india](https://dev.events/AS/IN/web3) - upcoming web3 events across indian cities
 - [Reskilll: blockchain hackathons](https://reskilll.com/allhacks/c/blockchain) - another listing of blockchain hackathons
+
+## toolkits & templates
+- [kol-campaign-kit](https://github.com/0xkrishnac7/kol-campaign-kit) - templates to vet, brief, track and report on KOL campaigns
+- [utm-builder](https://0xkrishnac7.github.io/utm-builder/) - free tracked-link builder for creator and community campaigns, with bulk mode
+- [community-metrics](https://github.com/0xkrishnac7/community-metrics) - metrics, a monthly scorecard and a city chapter playbook for telegram/discord communities
+- [hackathon-playbook](https://github.com/0xkrishnac7/hackathon-playbook) - sponsoring and running web3 hackathons that leave you with builders, not just submissions
 
 ## policy & advocacy
 - Bharat Web3 Association - industry body for india's crypto & web3 sector ([launch coverage](https://techcrunch.com/2022/11/03/coinbase-and-polygon-back-new-crypto-advocacy-group-in-india))
