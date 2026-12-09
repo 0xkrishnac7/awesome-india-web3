@@ -28,9 +28,9 @@ a curated list of communities, events, hackathon platforms and reads for anyone 
 - [Stellar India](https://x.com/IND_Stellar) - stellar ecosystem in india
 
 ## events & conferences
-- [ETHIndia](https://x.com/ETHIndiaco) - hackathons, fellowships and grants for the indian ethereum community
+- [ETHIndia](https://x.com/ETHIndiaco) - hackathons, fellowships and grants for the indian ethereum community (2025 ran as the smaller [ETHIndia Villa](https://ethindia-villa.devfolio.co/) format)
 - [ETHMumbai](https://x.com/ETHMumbai) - ethereum conference + hackathon in mumbai ([2026 recap](https://devfolio.co/blog/ethmumbai2026/))
-- India Blockchain Week - bengaluru, december ([event listing](https://cointelegraph.com/events/events-page/india-blockchain-week-2))
+- India Blockchain Week - annual web3 event series hosted by hashed emergent. 2025 was in bengaluru (dec 1-7), the 2026 conference moved to mumbai (nov 1-2) ([2026 guide](https://www.gate.com/crypto-wiki/article/india-blockchain-week))
 - [Hack4Bengal](https://x.com/hack4bengal) - eastern india's largest hackathon community, kolkata
 - [Hack In Hills](https://x.com/hackinhills) - build-and-ship hackathon in the mountains
 
